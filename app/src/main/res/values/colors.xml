@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background -->
+    <color name="background">#F8F4EE</color>
+
+    <!-- Card -->
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Accent - warm deep gold -->
+    <color name="accent">#B8860B</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#5C5C5C</color>
+    <color name="text_hint">#A0A0A0</color>
+
+    <!-- Decorative quote mark (very faint) -->
+    <color name="quote_mark">#E8DDD0</color>
+
+    <!-- Button -->
+    <color name="button_background">#1A1A1A</color>
+    <color name="button_text">#FFFFFF</color>
+
+    <!-- Status bar -->
+    <color name="colorPrimaryDark">#1A1A1A</color>
+    <color name="colorPrimary">#1A1A1A</color>
+    <color name="colorAccent">#B8860B</color>
+</resources>
